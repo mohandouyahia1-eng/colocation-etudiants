@@ -1,0 +1,15 @@
+/* Style de la page d'accueil */
+body {
+  font-family: Arial;
+  margin: 20px;
+}
+
+/* Titre principal */
+h1 {
+  color: blue;
+}
+
+/* Titres des parties */
+h2 {
+  color: darkblue;
+}
