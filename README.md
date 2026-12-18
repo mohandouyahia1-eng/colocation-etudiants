@@ -24,3 +24,8 @@ Portail de recherche de colocataires et de logements étudiants.
 ## Diagramme de séquence
 Le projet suit le diagramme de séquence "Publier une annonce" :
 Étudiant -> Page Annonce -> Système -> Base de données -> Confirmation
+
+## Membres du groupe
+- Mohand Seghir Ouyahia
+- Amiar Ouardia
+  
